@@ -9,11 +9,11 @@ Also adds dozens of plugins and the following features: default keyboard binding
 
 go to the [Python downloads page](https://www.python.org/downloads/windows/)
 
-look for `Python 2.7`, and then run the `Windows x86 MSI installer`
+look for Python 2.7, and then run the Windows x86 MSI installer
 
 download [scite_with_python_0_7_0_win32.zip](https://github.com/downpoured/scite-with-python/releases/download/v0.7.0/scite_with_python_0_7_0_win32.zip) and uncompress
 
-open `SciTE.exe`
+open SciTE.exe
 
 ### Linux
 
