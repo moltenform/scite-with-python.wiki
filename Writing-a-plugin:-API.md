@@ -1,4 +1,147 @@
 
+| ScApp methods |  |
+| ------------- | ------------- |
+| ScApp.GetProperty(propname) | Returns value of property |
+| ScApp.SetProperty(propname, val) | Set value of property |
+| ScApp.UnsetProperty(propname) | Unset property |
+| ScApp.OpenFile(filename) | Open File |
+| ScApp.LocationNext() | Go to next location |
+| ScApp.LocationPrev() | Go to previous location |
+| ScApp.GetFilePath() | Returns full file path |
+| ScApp.GetFileName() | Returns file name |
+| ScApp.GetFileDirectory() | Returns directory of file |
+| ScApp.GetExternalPython() | Returns path of Python binary |
+| ScApp.GetSciteDirectory() | Returns SciTE location |
+| ScApp.GetSciteUserDirectory() | Returns SciTE user dir location |
+| ScApp.CmdAbbrev() | Expand Abbreviation |
+| ScApp.CmdAbout() | About SciTE |
+| ScApp.CmdActivate() | Activate |
+| ScApp.CmdBlockComment() | Block Comment or Uncomment |
+| ScApp.CmdBookmarkClearAll() | Clear All Bookmarks |
+| ScApp.CmdBookmarkNext() | Next Bookmark |
+| ScApp.CmdBookmarkNextSelect() | Select to next bookmark |
+| ScApp.CmdBookmarkPrev() | Previous Bookmark |
+| ScApp.CmdBookmarkPrevSelect() | Select to prev bookmark |
+| ScApp.CmdBookmarkToggle() | Toggle Bookmark |
+| ScApp.CmdBoxComment() | Box Comment |
+| ScApp.CmdBuild() | Build |
+| ScApp.CmdClean() | Clean |
+| ScApp.CmdClear() | Delete |
+| ScApp.CmdClearOutput() | Clear Output |
+| ScApp.CmdClose() | Close |
+| ScApp.CmdCloseAll() | Close All |
+| ScApp.CmdCompile() | Compile |
+| ScApp.CmdComplete() | Complete Symbol |
+| ScApp.CmdCompleteWord() | Complete Word |
+| ScApp.CmdCopy() | Copy |
+| ScApp.CmdCopyAsRtf() | Copy as RTF |
+| ScApp.CmdCopyPath() | Copy Path |
+| ScApp.CmdCut() | Cut |
+| ScApp.CmdDuplicate() | Duplicate |
+| ScApp.CmdEncodingDefault() | Code Page Property |
+| ScApp.CmdEncodingUCookie() | UTF-8 |
+| ScApp.CmdEncodingUcs2be() | UTF-16 Big Endian |
+| ScApp.CmdEncodingUcs2le() | UTF-16 Little Endian |
+| ScApp.CmdEncodingUtf8() | UTF-8 with BOM |
+| ScApp.CmdEolConvert() | Convert Line End Characters |
+| ScApp.CmdEolCr() | CR |
+| ScApp.CmdEolCrlf() | CR + LF |
+| ScApp.CmdEolLf() | LF |
+| ScApp.CmdExpand() | Toggle current fold |
+| ScApp.CmdExpandEnsureChildrenVisible() | Ensure children visible |
+| ScApp.CmdFind() | Find |
+| ScApp.CmdFindInFiles() | Find in Files |
+| ScApp.CmdFindNext() | Find Next |
+| ScApp.CmdFindNextBack() | Find Previous |
+| ScApp.CmdFindNextBackSel() | Find prev and select what is found |
+| ScApp.CmdFindNextSel() | Find next and select what is found |
+| ScApp.CmdFoldMargin() | Fold Margin |
+| ScApp.CmdFullScreen() | Full Screen |
+| ScApp.CmdGo() | Go |
+| ScApp.CmdGoto() | Go to |
+| ScApp.CmdHelp() | Help |
+| ScApp.CmdHelpScite() | SciTE Help |
+| ScApp.CmdIncrementalSearch() | Incremental Search |
+| ScApp.CmdInsAbbrev() | Insert Abbreviation |
+| ScApp.CmdJoin() | Join |
+| ScApp.CmdLineNumberMargin() | Line Numbers |
+| ScApp.CmdLoadSession() | Load Session |
+| ScApp.CmdLowerCase() | Make Selection Lowercase |
+| ScApp.CmdMacroList() | List Macros |
+| ScApp.CmdMatchBrace() | Match Brace |
+| ScApp.CmdMonoFont() | Use Monospaced Font |
+| ScApp.CmdMoveTabLeft() |  |
+| ScApp.CmdMoveTabRight() |  |
+| ScApp.CmdNew() | New |
+| ScApp.CmdNextFile() | Next |
+| ScApp.CmdNextFileStack() |  |
+| ScApp.CmdNextMatchPpc() | Go to next preprocessor section |
+| ScApp.CmdNextMsg() | Next Message |
+| ScApp.CmdOnTop() | Always On Top |
+| ScApp.CmdOpen() | Open |
+| ScApp.CmdOpenAbbrevProperties() | Open Abbreviations File |
+| ScApp.CmdOpenDirectoryProperties() | Open Directory Options File |
+| ScApp.CmdOpenFilesHere() | Open Files Here |
+| ScApp.CmdOpenGlobalProperties() | Open Global Options File |
+| ScApp.CmdOpenLocalProperties() | Open Local Options File |
+| ScApp.CmdOpenLuaExternalfile() | Open Lua Startup Script |
+| ScApp.CmdOpenSelected() | Open Selected Filename |
+| ScApp.CmdOpenUserProperties() | Open User Options File |
+| ScApp.CmdPaste() | Paste |
+| ScApp.CmdPasteAndDown() |  |
+| ScApp.CmdPrevFile() | Previous |
+| ScApp.CmdPrevFileStack() |  |
+| ScApp.CmdPrevMatchPpc() | Go to prev preprocessor section |
+| ScApp.CmdPrevMsg() | Previous Message |
+| ScApp.CmdPrint() | Print |
+| ScApp.CmdPrintSetup() | Page Setup |
+| ScApp.CmdQuit() | Exit |
+| ScApp.CmdReadOnly() | Read-Only |
+| ScApp.CmdRedo() | Redo |
+| ScApp.CmdReplace() | Replace |
+| ScApp.CmdRevert() | Revert |
+| ScApp.CmdSave() | Save |
+| ScApp.CmdSaveACopy() | Save a Copy |
+| ScApp.CmdSaveAll() | Save All |
+| ScApp.CmdSaveAs() | Save As |
+| ScApp.CmdSaveAsHtml() | As HTML |
+| ScApp.CmdSaveAsPdf() | As PDF |
+| ScApp.CmdSaveAsRtf() | As RTF |
+| ScApp.CmdSaveAsTex() | As LaTeX |
+| ScApp.CmdSaveAsXml() | As XML |
+| ScApp.CmdSaveSession() | Save Session |
+| ScApp.CmdSelMargin() | Margin |
+| ScApp.CmdSelectAll() | Select All |
+| ScApp.CmdSelectToBrace() | Select to Brace |
+| ScApp.CmdSelectToNextMatchPpc() | Select to next preprocessor section |
+| ScApp.CmdSelectToPrevMatchPpc() | Select to prev preprocessor section |
+| ScApp.CmdSelectionAddEach() | Selection Add Each |
+| ScApp.CmdSelectionAddNext() | Selection Add Next |
+| ScApp.CmdShowCalltip() | Show Calltip |
+| ScApp.CmdSplit() | Split |
+| ScApp.CmdSplitVertical() | Vertical Split |
+| ScApp.CmdStopExecute() | Stop Executing |
+| ScApp.CmdStreamComment() | Stream Comment |
+| ScApp.CmdSwitchPane() | Switch Pane |
+| ScApp.CmdTabSize() | Change Indentation Settings |
+| ScApp.CmdToggleFoldAll() | Toggle all folds |
+| ScApp.CmdToggleFoldRecursive() |  |
+| ScApp.CmdToggleOutput() | Output |
+| ScApp.CmdToggleParameters() | Parameters |
+| ScApp.CmdUndo() | Undo |
+| ScApp.CmdUnslash() |  |
+| ScApp.CmdUpperCase() | Make Selection Uppercase |
+| ScApp.CmdViewEol() | End of Line |
+| ScApp.CmdViewGuides() | Indentation Guides |
+| ScApp.CmdViewSpace() | Whitespace |
+| ScApp.CmdViewStatusBar() | Status Bar |
+| ScApp.CmdViewTabBar() | Tab Bar |
+| ScApp.CmdViewToolbar() | Tool Bar |
+| ScApp.CmdWrap() | Wrap |
+| ScApp.CmdWrapAround() |  |
+| ScApp.CmdWrapOutput() | Wrap Output |
+
+
 | Text retrieval and modification  |  |
 | ------------- | ------------- |
 | ScEditor.AddText(string text) | Add text to the document at current position. [more](http://www.scintilla.org/ScintillaDoc.html#SCI_ADDTEXT) |
@@ -771,145 +914,224 @@
 | ScEditor.WordRightEndExtend() | Move caret right one word, position cursor at end of word, extending selection to new caret position. [more](http://www.scintilla.org/ScintillaDoc.html#KeyboardCommands) |
 | ScEditor.WordRightExtend() | Move caret right one word extending selection to new caret position. [more](http://www.scintilla.org/ScintillaDoc.html#KeyboardCommands) |
 
-| ScApp methods |  |
-| ------------- | ------------- |
-| ScApp.GetProperty(propname) | Returns value of property |
-| ScApp.SetProperty(propname, val) | Set value of property |
-| ScApp.UnsetProperty(propname) | Unset property |
-| ScApp.OpenFile(filename) | Open File |
-| ScApp.LocationNext() | Go to next location |
-| ScApp.LocationPrev() | Go to previous location |
-| ScApp.GetFilePath() | Returns full file path |
-| ScApp.GetFileName() | Returns file name |
-| ScApp.GetFileDirectory() | Returns directory of file |
-| ScApp.GetExternalPython() | Returns path of Python binary |
-| ScApp.GetSciteDirectory() | Returns SciTE location |
-| ScApp.GetSciteUserDirectory() | Returns SciTE user dir location |
-| ScApp.CmdAbbrev() | Expand Abbreviation |
-| ScApp.CmdAbout() | About SciTE |
-| ScApp.CmdActivate() | Activate |
-| ScApp.CmdBlockComment() | Block Comment or Uncomment |
-| ScApp.CmdBookmarkClearAll() | Clear All Bookmarks |
-| ScApp.CmdBookmarkNext() | Next Bookmark |
-| ScApp.CmdBookmarkNextSelect() | Select to next bookmark |
-| ScApp.CmdBookmarkPrev() | Previous Bookmark |
-| ScApp.CmdBookmarkPrevSelect() | Select to prev bookmark |
-| ScApp.CmdBookmarkToggle() | Toggle Bookmark |
-| ScApp.CmdBoxComment() | Box Comment |
-| ScApp.CmdBuild() | Build |
-| ScApp.CmdClean() | Clean |
-| ScApp.CmdClear() | Delete |
-| ScApp.CmdClearOutput() | Clear Output |
-| ScApp.CmdClose() | Close |
-| ScApp.CmdCloseAll() | Close All |
-| ScApp.CmdCompile() | Compile |
-| ScApp.CmdComplete() | Complete Symbol |
-| ScApp.CmdCompleteWord() | Complete Word |
-| ScApp.CmdCopy() | Copy |
-| ScApp.CmdCopyAsRtf() | Copy as RTF |
-| ScApp.CmdCopyPath() | Copy Path |
-| ScApp.CmdCut() | Cut |
-| ScApp.CmdDuplicate() | Duplicate |
-| ScApp.CmdEncodingDefault() | Code Page Property |
-| ScApp.CmdEncodingUCookie() | UTF-8 |
-| ScApp.CmdEncodingUcs2be() | UTF-16 Big Endian |
-| ScApp.CmdEncodingUcs2le() | UTF-16 Little Endian |
-| ScApp.CmdEncodingUtf8() | UTF-8 with BOM |
-| ScApp.CmdEolConvert() | Convert Line End Characters |
-| ScApp.CmdEolCr() | CR |
-| ScApp.CmdEolCrlf() | CR + LF |
-| ScApp.CmdEolLf() | LF |
-| ScApp.CmdExpand() | Toggle current fold |
-| ScApp.CmdExpandEnsureChildrenVisible() | Ensure children visible |
-| ScApp.CmdFind() | Find |
-| ScApp.CmdFindInFiles() | Find in Files |
-| ScApp.CmdFindNext() | Find Next |
-| ScApp.CmdFindNextBack() | Find Previous |
-| ScApp.CmdFindNextBackSel() | Find prev and select what is found |
-| ScApp.CmdFindNextSel() | Find next and select what is found |
-| ScApp.CmdFoldMargin() | Fold Margin |
-| ScApp.CmdFullScreen() | Full Screen |
-| ScApp.CmdGo() | Go |
-| ScApp.CmdGoto() | Go to |
-| ScApp.CmdHelp() | Help |
-| ScApp.CmdHelpScite() | SciTE Help |
-| ScApp.CmdIncrementalSearch() | Incremental Search |
-| ScApp.CmdInsAbbrev() | Insert Abbreviation |
-| ScApp.CmdJoin() | Join |
-| ScApp.CmdLineNumberMargin() | Line Numbers |
-| ScApp.CmdLoadSession() | Load Session |
-| ScApp.CmdLowerCase() | Make Selection Lowercase |
-| ScApp.CmdMacroList() | List Macros |
-| ScApp.CmdMatchBrace() | Match Brace |
-| ScApp.CmdMonoFont() | Use Monospaced Font |
-| ScApp.CmdMoveTabLeft() |  |
-| ScApp.CmdMoveTabRight() |  |
-| ScApp.CmdNew() | New |
-| ScApp.CmdNextFile() | Next |
-| ScApp.CmdNextFileStack() |  |
-| ScApp.CmdNextMatchPpc() | Go to next preprocessor section |
-| ScApp.CmdNextMsg() | Next Message |
-| ScApp.CmdOnTop() | Always On Top |
-| ScApp.CmdOpen() | Open |
-| ScApp.CmdOpenAbbrevProperties() | Open Abbreviations File |
-| ScApp.CmdOpenDirectoryProperties() | Open Directory Options File |
-| ScApp.CmdOpenFilesHere() | Open Files Here |
-| ScApp.CmdOpenGlobalProperties() | Open Global Options File |
-| ScApp.CmdOpenLocalProperties() | Open Local Options File |
-| ScApp.CmdOpenLuaExternalfile() | Open Lua Startup Script |
-| ScApp.CmdOpenSelected() | Open Selected Filename |
-| ScApp.CmdOpenUserProperties() | Open User Options File |
-| ScApp.CmdPaste() | Paste |
-| ScApp.CmdPasteAndDown() |  |
-| ScApp.CmdPrevFile() | Previous |
-| ScApp.CmdPrevFileStack() |  |
-| ScApp.CmdPrevMatchPpc() | Go to prev preprocessor section |
-| ScApp.CmdPrevMsg() | Previous Message |
-| ScApp.CmdPrint() | Print |
-| ScApp.CmdPrintSetup() | Page Setup |
-| ScApp.CmdQuit() | Exit |
-| ScApp.CmdReadOnly() | Read-Only |
-| ScApp.CmdRedo() | Redo |
-| ScApp.CmdReplace() | Replace |
-| ScApp.CmdRevert() | Revert |
-| ScApp.CmdSave() | Save |
-| ScApp.CmdSaveACopy() | Save a Copy |
-| ScApp.CmdSaveAll() | Save All |
-| ScApp.CmdSaveAs() | Save As |
-| ScApp.CmdSaveAsHtml() | As HTML |
-| ScApp.CmdSaveAsPdf() | As PDF |
-| ScApp.CmdSaveAsRtf() | As RTF |
-| ScApp.CmdSaveAsTex() | As LaTeX |
-| ScApp.CmdSaveAsXml() | As XML |
-| ScApp.CmdSaveSession() | Save Session |
-| ScApp.CmdSelMargin() | Margin |
-| ScApp.CmdSelectAll() | Select All |
-| ScApp.CmdSelectToBrace() | Select to Brace |
-| ScApp.CmdSelectToNextMatchPpc() | Select to next preprocessor section |
-| ScApp.CmdSelectToPrevMatchPpc() | Select to prev preprocessor section |
-| ScApp.CmdSelectionAddEach() | Selection Add Each |
-| ScApp.CmdSelectionAddNext() | Selection Add Next |
-| ScApp.CmdShowCalltip() | Show Calltip |
-| ScApp.CmdSplit() | Split |
-| ScApp.CmdSplitVertical() | Vertical Split |
-| ScApp.CmdStopExecute() | Stop Executing |
-| ScApp.CmdStreamComment() | Stream Comment |
-| ScApp.CmdSwitchPane() | Switch Pane |
-| ScApp.CmdTabSize() | Change Indentation Settings |
-| ScApp.CmdToggleFoldAll() | Toggle all folds |
-| ScApp.CmdToggleFoldRecursive() |  |
-| ScApp.CmdToggleOutput() | Output |
-| ScApp.CmdToggleParameters() | Parameters |
-| ScApp.CmdUndo() | Undo |
-| ScApp.CmdUnslash() |  |
-| ScApp.CmdUpperCase() | Make Selection Uppercase |
-| ScApp.CmdViewEol() | End of Line |
-| ScApp.CmdViewGuides() | Indentation Guides |
-| ScApp.CmdViewSpace() | Whitespace |
-| ScApp.CmdViewStatusBar() | Status Bar |
-| ScApp.CmdViewTabBar() | Tab Bar |
-| ScApp.CmdViewToolbar() | Tool Bar |
-| ScApp.CmdWrap() | Wrap |
-| ScApp.CmdWrapAround() |  |
-| ScApp.CmdWrapOutput() | Wrap Output |
+
+| Constants | 
+| ------------- | 
+| int ScConst.MakeKeymod(keycode, bool shift, bool ctrl, bool alt) | 
+| int ScConst.MakeColor(byte red, byte green, byte blue) | 
+| tuple ScConst.GetColor(int v) | 
+| ScConst.StopEventPropagation | 
+| ScConst.ANNOTATION\_BOXED | 
+| ScConst.ANNOTATION\_HIDDEN | 
+| ScConst.ANNOTATION\_INDENTED | 
+| ScConst.ANNOTATION\_STANDARD | 
+| ScConst.CARETSTYLE\_BLOCK | 
+| ScConst.CARETSTYLE\_INVISIBLE | 
+| ScConst.CARETSTYLE\_LINE | 
+| ScConst.CARET\_EVEN | 
+| ScConst.CARET\_JUMPS | 
+| ScConst.CARET\_SLOP | 
+| ScConst.CARET\_STRICT | 
+| ScConst.EDGE\_BACKGROUND | 
+| ScConst.EDGE\_LINE | 
+| ScConst.EDGE\_NONE | 
+| ScConst.INDIC0\_MASK | 
+| ScConst.INDIC1\_MASK | 
+| ScConst.INDIC2\_MASK | 
+| ScConst.INDICS\_MASK | 
+| ScConst.INDIC\_BOX | 
+| ScConst.INDIC\_COMPOSITIONTHICK | 
+| ScConst.INDIC\_COMPOSITIONTHIN | 
+| ScConst.INDIC\_CONTAINER | 
+| ScConst.INDIC\_DASH | 
+| ScConst.INDIC\_DIAGONAL | 
+| ScConst.INDIC\_DOTBOX | 
+| ScConst.INDIC\_DOTS | 
+| ScConst.INDIC\_FULLBOX | 
+| ScConst.INDIC\_HIDDEN | 
+| ScConst.INDIC\_IME | 
+| ScConst.INDIC\_IME\_MAX | 
+| ScConst.INDIC\_MAX | 
+| ScConst.INDIC\_PLAIN | 
+| ScConst.INDIC\_ROUNDBOX | 
+| ScConst.INDIC\_SQUIGGLE | 
+| ScConst.INDIC\_SQUIGGLELOW | 
+| ScConst.INDIC\_SQUIGGLEPIXMAP | 
+| ScConst.INDIC\_STRAIGHTBOX | 
+| ScConst.INDIC\_STRIKE | 
+| ScConst.INDIC\_TEXTFORE | 
+| ScConst.INDIC\_TT | 
+| ScConst.INVALID\_POSITION | 
+| ScConst.KEYWORDSET\_MAX | 
+| ScConst.MARKER\_MAX | 
+| ScConst.SCEN\_CHANGE | 
+| ScConst.SCEN\_KILLFOCUS | 
+| ScConst.SCEN\_SETFOCUS | 
+| ScConst.SCFIND\_CXX11REGEX | 
+| ScConst.SCFIND\_MATCHCASE | 
+| ScConst.SCFIND\_POSIX | 
+| ScConst.SCFIND\_REGEXP | 
+| ScConst.SCFIND\_WHOLEWORD | 
+| ScConst.SCFIND\_WORDSTART | 
+| ScConst.SCMOD\_ALT | 
+| ScConst.SCMOD\_CTRL | 
+| ScConst.SCMOD\_META | 
+| ScConst.SCMOD\_NORM | 
+| ScConst.SCMOD\_SHIFT | 
+| ScConst.SCMOD\_SUPER | 
+| ScConst.SCVS\_NONE | 
+| ScConst.SCVS\_RECTANGULARSELECTION | 
+| ScConst.SCVS\_USERACCESSIBLE | 
+| ScConst.SCWS\_INVISIBLE | 
+| ScConst.SCWS\_VISIBLEAFTERINDENT | 
+| ScConst.SCWS\_VISIBLEALWAYS | 
+| ScConst.SCWS\_VISIBLEONLYININDENT | 
+| ScConst.SC\_ALPHA\_NOALPHA | 
+| ScConst.SC\_ALPHA\_OPAQUE | 
+| ScConst.SC\_ALPHA\_TRANSPARENT | 
+| ScConst.SC\_AUTOMATICFOLD\_CHANGE | 
+| ScConst.SC\_AUTOMATICFOLD\_CLICK | 
+| ScConst.SC\_AUTOMATICFOLD\_SHOW | 
+| ScConst.SC\_CACHE\_CARET | 
+| ScConst.SC\_CACHE\_DOCUMENT | 
+| ScConst.SC\_CACHE\_NONE | 
+| ScConst.SC\_CACHE\_PAGE | 
+| ScConst.SC\_CARETSTICKY\_OFF | 
+| ScConst.SC\_CARETSTICKY\_ON | 
+| ScConst.SC\_CARETSTICKY\_WHITESPACE | 
+| ScConst.SC\_CASEINSENSITIVEBEHAVIOUR\_IGNORECASE | 
+| ScConst.SC\_CASEINSENSITIVEBEHAVIOUR\_RESPECTCASE | 
+| ScConst.SC\_CASE\_CAMEL | 
+| ScConst.SC\_CASE\_LOWER | 
+| ScConst.SC\_CASE\_MIXED | 
+| ScConst.SC\_CASE\_UPPER | 
+| ScConst.SC\_CHARSET\_8859\_15 | 
+| ScConst.SC\_CHARSET\_ANSI | 
+| ScConst.SC\_CHARSET\_ARABIC | 
+| ScConst.SC\_CHARSET\_BALTIC | 
+| ScConst.SC\_CHARSET\_CHINESEBIG5 | 
+| ScConst.SC\_CHARSET\_CYRILLIC | 
+| ScConst.SC\_CHARSET\_DEFAULT | 
+| ScConst.SC\_CHARSET\_EASTEUROPE | 
+| ScConst.SC\_CHARSET\_GB2312 | 
+| ScConst.SC\_CHARSET\_GREEK | 
+| ScConst.SC\_CHARSET\_HANGUL | 
+| ScConst.SC\_CHARSET\_HEBREW | 
+| ScConst.SC\_CHARSET\_JOHAB | 
+| ScConst.SC\_CHARSET\_MAC | 
+| ScConst.SC\_CHARSET\_OEM | 
+| ScConst.SC\_CHARSET\_OEM866 | 
+| ScConst.SC\_CHARSET\_RUSSIAN | 
+| ScConst.SC\_CHARSET\_SHIFTJIS | 
+| ScConst.SC\_CHARSET\_SYMBOL | 
+| ScConst.SC\_CHARSET\_THAI | 
+| ScConst.SC\_CHARSET\_TURKISH | 
+| ScConst.SC\_CHARSET\_VIETNAMESE | 
+| ScConst.SC\_CP\_UTF8 | 
+| ScConst.SC\_CURSORARROW | 
+| ScConst.SC\_CURSORNORMAL | 
+| ScConst.SC\_CURSORREVERSEARROW | 
+| ScConst.SC\_CURSORWAIT | 
+| ScConst.SC\_EFF\_QUALITY\_ANTIALIASED | 
+| ScConst.SC\_EFF\_QUALITY\_DEFAULT | 
+| ScConst.SC\_EFF\_QUALITY\_LCD\_OPTIMIZED | 
+| ScConst.SC\_EFF\_QUALITY\_MASK | 
+| ScConst.SC\_EFF\_QUALITY\_NON\_ANTIALIASED | 
+| ScConst.SC\_EOL\_CR | 
+| ScConst.SC\_EOL\_CRLF | 
+| ScConst.SC\_EOL\_LF | 
+| ScConst.SC\_FOLDACTION\_CONTRACT | 
+| ScConst.SC\_FOLDACTION\_EXPAND | 
+| ScConst.SC\_FOLDACTION\_TOGGLE | 
+| ScConst.SC\_FOLDLEVELBASE | 
+| ScConst.SC\_FOLDLEVELHEADERFLAG | 
+| ScConst.SC\_FOLDLEVELNUMBERMASK | 
+| ScConst.SC\_FOLDLEVELWHITEFLAG | 
+| ScConst.SC\_FONT\_SIZE\_MULTIPLIER | 
+| ScConst.SC\_IDLESTYLING\_AFTERVISIBLE | 
+| ScConst.SC\_IDLESTYLING\_ALL | 
+| ScConst.SC\_IDLESTYLING\_NONE | 
+| ScConst.SC\_IDLESTYLING\_TOVISIBLE | 
+| ScConst.SC\_IME\_INLINE | 
+| ScConst.SC\_IME\_WINDOWED | 
+| ScConst.SC\_INDICFLAG\_VALUEFORE | 
+| ScConst.SC\_INDICVALUEBIT | 
+| ScConst.SC\_INDICVALUEMASK | 
+| ScConst.SC\_IV\_LOOKBOTH | 
+| ScConst.SC\_IV\_LOOKFORWARD | 
+| ScConst.SC\_IV\_NONE | 
+| ScConst.SC\_IV\_REAL | 
+| ScConst.SC\_LINE\_END\_TYPE\_DEFAULT | 
+| ScConst.SC\_LINE\_END\_TYPE\_UNICODE | 
+| ScConst.SC\_MARGINOPTION\_NONE | 
+| ScConst.SC\_MARGINOPTION\_SUBLINESELECT | 
+| ScConst.SC\_MARGIN\_BACK | 
+| ScConst.SC\_MARGIN\_FORE | 
+| ScConst.SC\_MARGIN\_NUMBER | 
+| ScConst.SC\_MARGIN\_RTEXT | 
+| ScConst.SC\_MARGIN\_SYMBOL | 
+| ScConst.SC\_MARGIN\_TEXT | 
+| ScConst.SC\_MASK\_FOLDERS | 
+| ScConst.SC\_MAX\_MARGIN | 
+| ScConst.SC\_MULTIAUTOC\_EACH | 
+| ScConst.SC\_MULTIAUTOC\_ONCE | 
+| ScConst.SC\_MULTIPASTE\_EACH | 
+| ScConst.SC\_MULTIPASTE\_ONCE | 
+| ScConst.SC\_ORDER\_CUSTOM | 
+| ScConst.SC\_ORDER\_PERFORMSORT | 
+| ScConst.SC\_ORDER\_PRESORTED | 
+| ScConst.SC\_PHASES\_MULTIPLE | 
+| ScConst.SC\_PHASES\_ONE | 
+| ScConst.SC\_PHASES\_TWO | 
+| ScConst.SC\_PRINT\_BLACKONWHITE | 
+| ScConst.SC\_PRINT\_COLOURONWHITE | 
+| ScConst.SC\_PRINT\_COLOURONWHITEDEFAULTBG | 
+| ScConst.SC\_PRINT\_INVERTLIGHT | 
+| ScConst.SC\_PRINT\_NORMAL | 
+| ScConst.SC\_SEL\_LINES | 
+| ScConst.SC\_SEL\_RECTANGLE | 
+| ScConst.SC\_SEL\_STREAM | 
+| ScConst.SC\_SEL\_THIN | 
+| ScConst.SC\_STATUS\_BADALLOC | 
+| ScConst.SC\_STATUS\_FAILURE | 
+| ScConst.SC\_STATUS\_OK | 
+| ScConst.SC\_STATUS\_WARN\_REGEX | 
+| ScConst.SC\_STATUS\_WARN\_START | 
+| ScConst.SC\_TECHNOLOGY\_DEFAULT | 
+| ScConst.SC\_TECHNOLOGY\_DIRECTWRITE | 
+| ScConst.SC\_TECHNOLOGY\_DIRECTWRITEDC | 
+| ScConst.SC\_TECHNOLOGY\_DIRECTWRITERETAIN | 
+| ScConst.SC\_TIME\_FOREVER | 
+| ScConst.SC\_TYPE\_BOOLEAN | 
+| ScConst.SC\_TYPE\_INTEGER | 
+| ScConst.SC\_TYPE\_STRING | 
+| ScConst.SC\_WEIGHT\_BOLD | 
+| ScConst.SC\_WEIGHT\_NORMAL | 
+| ScConst.SC\_WEIGHT\_SEMIBOLD | 
+| ScConst.SC\_WRAPINDENT\_FIXED | 
+| ScConst.SC\_WRAPINDENT\_INDENT | 
+| ScConst.SC\_WRAPINDENT\_SAME | 
+| ScConst.SC\_WRAPVISUALFLAGLOC\_DEFAULT | 
+| ScConst.SC\_WRAPVISUALFLAGLOC\_END\_BY\_TEXT | 
+| ScConst.SC\_WRAPVISUALFLAGLOC\_START\_BY\_TEXT | 
+| ScConst.SC\_WRAPVISUALFLAG\_END | 
+| ScConst.SC\_WRAPVISUALFLAG\_MARGIN | 
+| ScConst.SC\_WRAPVISUALFLAG\_NONE | 
+| ScConst.SC\_WRAPVISUALFLAG\_START | 
+| ScConst.SC\_WRAP\_CHAR | 
+| ScConst.SC\_WRAP\_NONE | 
+| ScConst.SC\_WRAP\_WHITESPACE | 
+| ScConst.SC\_WRAP\_WORD | 
+| ScConst.STYLE\_BRACEBAD | 
+| ScConst.STYLE\_BRACELIGHT | 
+| ScConst.STYLE\_CALLTIP | 
+| ScConst.STYLE\_CONTROLCHAR | 
+| ScConst.STYLE\_DEFAULT | 
+| ScConst.STYLE\_INDENTGUIDE | 
+| ScConst.STYLE\_LASTPREDEFINED | 
+| ScConst.STYLE\_LINENUMBER | 
+| ScConst.STYLE\_MAX | 
+| ScConst.UNDO\_MAY\_COALESCE | 
+| ScConst.VISIBLE\_SLOP | 
+| ScConst.VISIBLE\_STRICT | 
 
