@@ -771,3 +771,145 @@
 | ScEditor.WordRightEndExtend() | Move caret right one word, position cursor at end of word, extending selection to new caret position. [more](http://www.scintilla.org/ScintillaDoc.html#KeyboardCommands) |
 | ScEditor.WordRightExtend() | Move caret right one word extending selection to new caret position. [more](http://www.scintilla.org/ScintillaDoc.html#KeyboardCommands) |
 
+| ScApp methods |  |
+| ------------- | ------------- |
+| ScApp.GetProperty(propname) | Returns value of property |
+| ScApp.SetProperty(propname, val) | Set value of property |
+| ScApp.UnsetProperty(propname) | Unset property |
+| ScApp.OpenFile(filename) | Open File |
+| ScApp.LocationNext() | Go to next location |
+| ScApp.LocationPrev() | Go to previous location |
+| ScApp.GetFilePath() | Returns full file path |
+| ScApp.GetFileName() | Returns file name |
+| ScApp.GetFileDirectory() | Returns directory of file |
+| ScApp.GetExternalPython() | Returns path of Python binary |
+| ScApp.GetSciteDirectory() | Returns SciTE location |
+| ScApp.GetSciteUserDirectory() | Returns SciTE user dir location |
+| ScApp.CmdAbbrev() | Expand Abbreviation |
+| ScApp.CmdAbout() | About SciTE |
+| ScApp.CmdActivate() | Activate |
+| ScApp.CmdBlockComment() | Block Comment or Uncomment |
+| ScApp.CmdBookmarkClearAll() | Clear All Bookmarks |
+| ScApp.CmdBookmarkNext() | Next Bookmark |
+| ScApp.CmdBookmarkNextSelect() | Select to next bookmark |
+| ScApp.CmdBookmarkPrev() | Previous Bookmark |
+| ScApp.CmdBookmarkPrevSelect() | Select to prev bookmark |
+| ScApp.CmdBookmarkToggle() | Toggle Bookmark |
+| ScApp.CmdBoxComment() | Box Comment |
+| ScApp.CmdBuild() | Build |
+| ScApp.CmdClean() | Clean |
+| ScApp.CmdClear() | Delete |
+| ScApp.CmdClearOutput() | Clear Output |
+| ScApp.CmdClose() | Close |
+| ScApp.CmdCloseAll() | Close All |
+| ScApp.CmdCompile() | Compile |
+| ScApp.CmdComplete() | Complete Symbol |
+| ScApp.CmdCompleteWord() | Complete Word |
+| ScApp.CmdCopy() | Copy |
+| ScApp.CmdCopyAsRtf() | Copy as RTF |
+| ScApp.CmdCopyPath() | Copy Path |
+| ScApp.CmdCut() | Cut |
+| ScApp.CmdDuplicate() | Duplicate |
+| ScApp.CmdEncodingDefault() | Code Page Property |
+| ScApp.CmdEncodingUCookie() | UTF-8 |
+| ScApp.CmdEncodingUcs2be() | UTF-16 Big Endian |
+| ScApp.CmdEncodingUcs2le() | UTF-16 Little Endian |
+| ScApp.CmdEncodingUtf8() | UTF-8 with BOM |
+| ScApp.CmdEolConvert() | Convert Line End Characters |
+| ScApp.CmdEolCr() | CR |
+| ScApp.CmdEolCrlf() | CR + LF |
+| ScApp.CmdEolLf() | LF |
+| ScApp.CmdExpand() | Toggle current fold |
+| ScApp.CmdExpandEnsureChildrenVisible() | Ensure children visible |
+| ScApp.CmdFind() | Find |
+| ScApp.CmdFindInFiles() | Find in Files |
+| ScApp.CmdFindNext() | Find Next |
+| ScApp.CmdFindNextBack() | Find Previous |
+| ScApp.CmdFindNextBackSel() | Find prev and select what is found |
+| ScApp.CmdFindNextSel() | Find next and select what is found |
+| ScApp.CmdFoldMargin() | Fold Margin |
+| ScApp.CmdFullScreen() | Full Screen |
+| ScApp.CmdGo() | Go |
+| ScApp.CmdGoto() | Go to |
+| ScApp.CmdHelp() | Help |
+| ScApp.CmdHelpScite() | SciTE Help |
+| ScApp.CmdIncrementalSearch() | Incremental Search |
+| ScApp.CmdInsAbbrev() | Insert Abbreviation |
+| ScApp.CmdJoin() | Join |
+| ScApp.CmdLineNumberMargin() | Line Numbers |
+| ScApp.CmdLoadSession() | Load Session |
+| ScApp.CmdLowerCase() | Make Selection Lowercase |
+| ScApp.CmdMacroList() | List Macros |
+| ScApp.CmdMatchBrace() | Match Brace |
+| ScApp.CmdMonoFont() | Use Monospaced Font |
+| ScApp.CmdMoveTabLeft() |  |
+| ScApp.CmdMoveTabRight() |  |
+| ScApp.CmdNew() | New |
+| ScApp.CmdNextFile() | Next |
+| ScApp.CmdNextFileStack() |  |
+| ScApp.CmdNextMatchPpc() | Go to next preprocessor section |
+| ScApp.CmdNextMsg() | Next Message |
+| ScApp.CmdOnTop() | Always On Top |
+| ScApp.CmdOpen() | Open |
+| ScApp.CmdOpenAbbrevProperties() | Open Abbreviations File |
+| ScApp.CmdOpenDirectoryProperties() | Open Directory Options File |
+| ScApp.CmdOpenFilesHere() | Open Files Here |
+| ScApp.CmdOpenGlobalProperties() | Open Global Options File |
+| ScApp.CmdOpenLocalProperties() | Open Local Options File |
+| ScApp.CmdOpenLuaExternalfile() | Open Lua Startup Script |
+| ScApp.CmdOpenSelected() | Open Selected Filename |
+| ScApp.CmdOpenUserProperties() | Open User Options File |
+| ScApp.CmdPaste() | Paste |
+| ScApp.CmdPasteAndDown() |  |
+| ScApp.CmdPrevFile() | Previous |
+| ScApp.CmdPrevFileStack() |  |
+| ScApp.CmdPrevMatchPpc() | Go to prev preprocessor section |
+| ScApp.CmdPrevMsg() | Previous Message |
+| ScApp.CmdPrint() | Print |
+| ScApp.CmdPrintSetup() | Page Setup |
+| ScApp.CmdQuit() | Exit |
+| ScApp.CmdReadOnly() | Read-Only |
+| ScApp.CmdRedo() | Redo |
+| ScApp.CmdReplace() | Replace |
+| ScApp.CmdRevert() | Revert |
+| ScApp.CmdSave() | Save |
+| ScApp.CmdSaveACopy() | Save a Copy |
+| ScApp.CmdSaveAll() | Save All |
+| ScApp.CmdSaveAs() | Save As |
+| ScApp.CmdSaveAsHtml() | As HTML |
+| ScApp.CmdSaveAsPdf() | As PDF |
+| ScApp.CmdSaveAsRtf() | As RTF |
+| ScApp.CmdSaveAsTex() | As LaTeX |
+| ScApp.CmdSaveAsXml() | As XML |
+| ScApp.CmdSaveSession() | Save Session |
+| ScApp.CmdSelMargin() | Margin |
+| ScApp.CmdSelectAll() | Select All |
+| ScApp.CmdSelectToBrace() | Select to Brace |
+| ScApp.CmdSelectToNextMatchPpc() | Select to next preprocessor section |
+| ScApp.CmdSelectToPrevMatchPpc() | Select to prev preprocessor section |
+| ScApp.CmdSelectionAddEach() | Selection Add Each |
+| ScApp.CmdSelectionAddNext() | Selection Add Next |
+| ScApp.CmdShowCalltip() | Show Calltip |
+| ScApp.CmdSplit() | Split |
+| ScApp.CmdSplitVertical() | Vertical Split |
+| ScApp.CmdStopExecute() | Stop Executing |
+| ScApp.CmdStreamComment() | Stream Comment |
+| ScApp.CmdSwitchPane() | Switch Pane |
+| ScApp.CmdTabSize() | Change Indentation Settings |
+| ScApp.CmdToggleFoldAll() | Toggle all folds |
+| ScApp.CmdToggleFoldRecursive() |  |
+| ScApp.CmdToggleOutput() | Output |
+| ScApp.CmdToggleParameters() | Parameters |
+| ScApp.CmdUndo() | Undo |
+| ScApp.CmdUnslash() |  |
+| ScApp.CmdUpperCase() | Make Selection Uppercase |
+| ScApp.CmdViewEol() | End of Line |
+| ScApp.CmdViewGuides() | Indentation Guides |
+| ScApp.CmdViewSpace() | Whitespace |
+| ScApp.CmdViewStatusBar() | Status Bar |
+| ScApp.CmdViewTabBar() | Tab Bar |
+| ScApp.CmdViewToolbar() | Tool Bar |
+| ScApp.CmdWrap() | Wrap |
+| ScApp.CmdWrapAround() |  |
+| ScApp.CmdWrapOutput() | Wrap Output |
+
